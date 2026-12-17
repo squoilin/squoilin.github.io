@@ -32,7 +32,7 @@ Open-Source Projects
 * [GPExp](https://github.com/squoilin/GPExp): A Gaussian Processes framework for the analysis of Experimental Data
 * [ThermoCycle](https://thermocycle.squoilin.eu/): A Modelica Library for the dynamic modelling of thermal systems
 * [CoolProp](http://coolprop.sourceforge.net/index.html): An open-source, cross-platform, free property database based in C++ that includes pure fluids, pseudo-pure fluids, and humid air properties.
-* [Coolsolve](https://coolsolve.squoilin.eu/): An open-source equation solver based on CoolProp, compatible with the EES language
+* [Coolsolve](https://coolsolve.squoilin.eu/docs/): An open-source equation solver based on CoolProp, compatible with the EES language
 
 
 Contact
